@@ -1,0 +1,6 @@
+build/
+assets/
+out/
+*.mp4
+*.png
+transcripts.tar.gz
